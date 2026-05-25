@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Left Green Leaf/Husk -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M38,76 C30,68 30,50 42,34 C44,32 46,30 46,30 C46,30 42,42 43,56 C44,66 48,74 48,74 Z" />
+    
+    <!-- Right Green Leaf/Husk -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M70,76 C78,68 78,50 66,34 C64,32 62,30 62,30 C62,30 66,42 65,56 C64,66 60,74 60,74 Z" />
+
+    <!-- Center Yellow Corn Ear background -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M54,26 C43,33 43,62 50,78 C52,82 56,82 58,78 C65,62 65,33 54,26 Z" />
+
+    <!-- Kernel details -->
+    <!-- Center row -->
+    <path android:fillColor="#FFE082" android:pathData="M54,32m-3,0a3,3 0 1,1 6,0a3,3 0 1,1 -6,0" />
+    <path android:fillColor="#FFE082" android:pathData="M54,40m-3.5,0a3.5,3.5 0 1,1 7,0a3.5,3.5 0 1,1 -7,0" />
+    <path android:fillColor="#FFE082" android:pathData="M54,49m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <path android:fillColor="#FFE082" android:pathData="M54,58m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <path android:fillColor="#FFE082" android:pathData="M54,67m-3.5,0a3.5,3.5 0 1,1 7,0a3.5,3.5 0 1,1 -7,0" />
+    <path android:fillColor="#FFE082" android:pathData="M54,75m-3,0a3,3 0 1,1 6,0a3,3 0 1,1 -6,0" />
+
+    <!-- Left row -->
+    <path android:fillColor="#FFC107" android:pathData="M48,36m-2.5,0a2.5,2.5 0 1,1 5,0a2.5,2.5 0 1,1 -5,0" />
+    <path android:fillColor="#FFC107" android:pathData="M47,44m-3,0a3,3 0 1,1 6,0a3,3 0 1,1 -6,0" />
+    <path android:fillColor="#FFC107" android:pathData="M47,53m-3.5,0a3.5,3.5 0 1,1 7,0a3.5,3.5 0 1,1 -7,0" />
+    <path android:fillColor="#FFC107" android:pathData="M47,62m-3.5,0a3.5,3.5 0 1,1 7,0a3.5,3.5 0 1,1 -7,0" />
+    <path android:fillColor="#FFC107" android:pathData="M48,70m-2.5,0a2.5,2.5 0 1,1 5,0a2.5,2.5 0 1,1 -5,0" />
+
+    <!-- Right row -->
+    <path android:fillColor="#FFC107" android:pathData="M60,36m-2.5,0a2.5,2.5 0 1,1 5,0a2.5,2.5 0 1,1 -5,0" />
+    <path android:fillColor="#FFC107" android:pathData="M61,44m-3,0a3,3 0 1,1 6,0a3,3 0 1,1 -6,0" />
+    <path android:fillColor="#FFC107" android:pathData="M61,53m-3.5,0a3.5,3.5 0 1,1 7,0a3.5,3.5 0 1,1 -7,0" />
+    <path android:fillColor="#FFC107" android:pathData="M61,62m-3.5,0a3.5,3.5 0 1,1 7,0a3.5,3.5 0 1,1 -7,0" />
+    <path android:fillColor="#FFC107" android:pathData="M60,70m-2.5,0a2.5,2.5 0 1,1 5,0a2.5,2.5 0 1,1 -5,0" />
+
+    <!-- Stem -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M52,78 L56,78 L55,87 L53,87 Z" />
+</vector>

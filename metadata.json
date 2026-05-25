@@ -1,0 +1,6 @@
+{
+  "name": "Corn Yield Calculator",
+  "description": "An interactive, feature-rich Corn Yield Estimation & Tracking App with multi-method agronomic converters, calculation histories, and built-in AdMob integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
